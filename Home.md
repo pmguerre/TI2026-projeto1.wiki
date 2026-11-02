@@ -1,5 +1,7 @@
 # Sintaxe básica de Markdown
 
+[Listas](#listas) | [Código](#código)
+
 ## Parágrafos
 
 uma frase.
@@ -72,6 +74,7 @@ print(b)
 > Et tu Brutus!
 
 
+[Voltar acima](#sintaxe-básica-de-markdown)
 
 
 
